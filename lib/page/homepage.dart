@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:slicing_page_class/page/package_duration.dart';
+import 'package:slicing_page_class/widget/button.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -17,6 +19,7 @@ class HomePage extends StatelessWidget {
         elevation: 2,
         shadowColor: Colors.black,
         surfaceTintColor: Colors.white,
+        automaticallyImplyLeading: false,
       ),
       body: Padding(
         padding: EdgeInsets.symmetric(horizontal: 20, vertical: 30),
@@ -42,6 +45,7 @@ class HomePage extends StatelessWidget {
                   Padding(
                     padding: EdgeInsets.symmetric(horizontal: 15, vertical: 10),
                     child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Row(
                           children: [
@@ -59,6 +63,40 @@ class HomePage extends StatelessWidget {
                               style: GoogleFonts.poppins(
                                 fontWeight: FontWeight.w500,
                               ),
+                            ),
+                          ],
+                        ),
+                        SizedBox(height: 5),
+                        Text(
+                          "Indor || Air Conditioned",
+                          style: GoogleFonts.poppins(
+                            color: Colors.grey,
+                            fontSize: 16,
+                          ),
+                        ),
+                        SizedBox(height: 5),
+                        Row(
+                          children: [
+                            Text(
+                              "Rp.50.000/hour",
+                              style: GoogleFonts.poppins(
+                                fontWeight: FontWeight.w600,
+                                fontSize: 16,
+                              ),
+                            ),
+                            Spacer(),
+                            CustomButton(
+                              nameButton: "Select",
+                              onPressedButton: () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (context) => PackageDuration(),
+                                  ),
+                                );
+                              },
+                              widthButton: 120,
+                              heightButton: 30,
                             ),
                           ],
                         ),
