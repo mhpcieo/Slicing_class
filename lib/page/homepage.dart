@@ -96,7 +96,9 @@ class HomePage extends StatelessWidget {
                                 );
                               },
                               widthButton: 120,
-                              heightButton: 30,
+                              heightButton: 30, textButton: '',
+                fontColor: Colors.black,
+                backColor: Colors.blue,
                             ),
                           ],
                         ),

@@ -45,13 +45,16 @@ class BoardingPage extends StatelessWidget {
               ),
               SizedBox(height: 20),
               CustomButton(
-                nameButton: "habil",
+                nameButton: "Lest Go ",
                 onPressedButton: () {
                   Navigator.push(
                     context,
                     MaterialPageRoute(builder: (context) => HomePage()),
                   );
                 },
+                textButton: '',
+                fontColor: Colors.black,
+                backColor: Colors.blue,
               ),
             ],
           ),

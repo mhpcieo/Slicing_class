@@ -43,6 +43,7 @@ class PackageDuration extends StatelessWidget {
                   borderRadius: BorderRadius.circular(20),
                   border: Border.all(color: Colors.grey, width: 1.3),
                 ),
+                padding: EdgeInsets.all(15),
                 child: Column(
                   children: [
                     Row(
@@ -82,7 +83,6 @@ class PackageDuration extends StatelessWidget {
                     ),
                   ],
                 ),
-                padding: EdgeInsets.all(15),
               ),
             );
           },

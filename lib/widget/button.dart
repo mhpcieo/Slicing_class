@@ -3,10 +3,10 @@ import 'package:flutter/material.dart';
 class CustomButton extends StatelessWidget {
   final String nameButton;
   final VoidCallback? onPressedButton;
-  // voidCallback buat ngebalikin function kayak elevated button
-  // ? kalo gak ada function tetep jalan
   final double heightButton;
   final double widthButton;
+  final Color fontColor;
+  final Color backColor;
 
   const CustomButton({
     super.key,
@@ -14,6 +14,9 @@ class CustomButton extends StatelessWidget {
     required this.onPressedButton,
     this.heightButton = 50,
     this.widthButton = double.infinity,
+    required this.fontColor,
+    required this.backColor,
+    required String textButton,
   });
 
   @override
@@ -24,9 +27,9 @@ class CustomButton extends StatelessWidget {
       child: ElevatedButton(
         onPressed: onPressedButton,
         style: ElevatedButton.styleFrom(
-          backgroundColor: Colors.black,
+          backgroundColor: backColor,
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadiusGeometry.circular(10),
+            borderRadius: BorderRadius.circular(10),
           ),
         ),
         child: Text(
@@ -34,7 +37,7 @@ class CustomButton extends StatelessWidget {
           style: TextStyle(
             fontWeight: FontWeight.w600,
             fontSize: 16,
-            color: Colors.white,
+            color: fontColor,
           ),
         ),
       ),
